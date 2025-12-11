@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>ورود مدیر</title>
+    <style>
+        body { font-family: sans-serif; background: #f7f7f7; }
+        .box {
+            width: 350px; margin: 80px auto; padding: 25px;
+            background: white; border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        input {
+            width: 100%; padding: 10px; margin: 10px 0;
+            border: 1px solid #ccc; border-radius: 5px;
+        }
+        button {
+            width: 100%; padding: 10px; background: #007bff;
+            color: white; border: none; border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>ورود مدیر</h2>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="نام کاربری" required>
+        <input type="password" name="password" placeholder="رمز عبور" required>
+        <button type="submit">ورود</button>
+    </form>
+
+    <p style="margin-top: 10px;">
+        <a href="/admin/register">ثبت‌نام مدیر</a>
+    </p>
+</div>
+
+</body>
+</html>
